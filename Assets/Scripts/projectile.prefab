@@ -141,7 +141,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
   speed: 2
-  lifetime: 3
+  lifetime: 33.88
   damage: 10
   targetTag: Player
   destroyOnAnyCollision: 1
