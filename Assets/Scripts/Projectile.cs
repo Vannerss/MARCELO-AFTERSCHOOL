@@ -9,7 +9,7 @@ public class Projectile : MonoBehaviour
     public float lifetime = 3f;
 
     [Header("Damage")]
-    public int damage = 10;
+    public int damage = 1;
     public string targetTag = "Enemy";
 
     [Header("Impact")]

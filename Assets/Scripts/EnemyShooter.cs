@@ -51,6 +51,7 @@ public class EnemyShooter : MonoBehaviour
 
     void Shoot()
     {
+        fireRate = Random.Range(0.2f, 2f);
         nextFireTime = Time.time + fireRate;
 
         Vector2 direction = ((Vector2)target.position - (Vector2)firePoint.position).normalized;

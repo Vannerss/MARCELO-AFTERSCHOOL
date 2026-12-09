@@ -30,6 +30,8 @@ public class EnemySpawner : MonoBehaviour
 
     void Start()
     {
+        GameManager.instance.OnLevelPassed += OnLevelPassed;
+
         if (center == null)
         {
             var found = GameObject.FindGameObjectWithTag(centerTag);
@@ -38,6 +40,14 @@ public class EnemySpawner : MonoBehaviour
 
         if (spawnOnStart) SpawnWave();
         nextWaveTime = Time.time + timeBetweenWaves;
+    }
+
+    private void OnLevelPassed()
+    {
+        foreach (var obj in alive) 
+        {
+            Destroy(obj.gameObject);
+        }
     }
 
     void Update()

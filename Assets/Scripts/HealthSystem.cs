@@ -60,6 +60,8 @@ public class HealthSystem : MonoBehaviour
 
     void Die()
     {
+        GameManager.instance.playerIsDead = true;
+        Destroy(gameObject);
         isDead = true;
         onDeath.Invoke();
     }
