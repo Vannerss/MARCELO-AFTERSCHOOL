@@ -10,6 +10,7 @@ public class EnemyShooter : MonoBehaviour
 
     [Header("Shooting")]
     public GameObject projectilePrefab;
+    public GameObject secondLvlProj;
     public Transform firePoint;
     public float fireRate = 1.5f;
     public float shootingRange = 8f;
@@ -56,7 +57,8 @@ public class EnemyShooter : MonoBehaviour
 
         Vector2 direction = ((Vector2)target.position - (Vector2)firePoint.position).normalized;
 
-        GameObject bullet = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
+        var projectile = GameManager.instance.level == 1 ? projectilePrefab : secondLvlProj;
+        GameObject bullet = Instantiate(projectile, firePoint.position, Quaternion.identity);
         var proj = bullet.GetComponent<Projectile>();
         if (proj != null)
         {

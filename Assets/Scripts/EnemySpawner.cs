@@ -48,6 +48,9 @@ public class EnemySpawner : MonoBehaviour
         {
             Destroy(obj.gameObject);
         }
+
+        amountPerWave = 24;
+        SpawnWave();
     }
 
     void Update()

@@ -8,6 +8,8 @@ public class GameManager : MonoBehaviour
     public float targetRoundTime = 30;
     public float currentRoundTime = 0;
     public bool playerIsDead = false;
+    public int level = 1;
+
 
     public event Action OnLevelPassed;
 
@@ -38,6 +40,7 @@ public class GameManager : MonoBehaviour
         if (currentRoundTime >= targetRoundTime)
         {
             OnLevelPassed?.Invoke();
+            level = 2;
             currentRoundTime = 0;
         }
     }

@@ -106,6 +106,7 @@ MonoBehaviour:
   target: {fileID: 0}
   targetTag: Player
   projectilePrefab: {fileID: 7652504335826965044, guid: 6d33e5793da5e1746a56e2b3b0b86346, type: 3}
+  secondLvlProj: {fileID: 7652504335826965044, guid: c5be218f8eaa1974d96b990a184e32b8, type: 3}
   firePoint: {fileID: 0}
   fireRate: 1
   shootingRange: 13.04
